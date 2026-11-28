@@ -105,8 +105,8 @@ Classical sources credited: Nicomachus and Fibonacci's *Liber Quadratorum* (1225
 ## Document housekeeping
 - Removed "Classification: UNCLASSIFIED // ML INNOVATIONS PROPRIETARY".
 - Metadata author set to M. L. McKnight (was "Un-named"); titles, subjects and keywords set; category physics.ed-ph.
-- Affiliation: ML Innovations Research Lab (ML Innovations LLC), Pheba, MS.
-  - E-mail corrected to ml.innovation.research.lab@gmail.com.
+- Affiliation: ML Innovations Research Lab, Pheba, MS.
+  - E-mail corrected to ml.innovations.research.lab@gmail.com.
   - The public repository lists the email and affiliation only; the telephone number is omitted.
 - Consistent citations of the companion documents; textbook citations added.
 - Acknowledgement added: "AI tools assisted with code and drafting. The author reviewed all text, code and results and takes full responsibility for the content."

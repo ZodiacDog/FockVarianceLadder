@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "Fock Variance Ladder computational verification v2.0",
-  "author": "M. L. McKnight, ML Innovations Research Lab (ML Innovations LLC)",
+  "author": "M. L. McKnight, ML Innovations Research Lab",
   "run_time_local": "2026-11-23 17:07 UTC",
   "numpy": "2.5.5"
  },

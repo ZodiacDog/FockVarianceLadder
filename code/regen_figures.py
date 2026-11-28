@@ -2,7 +2,7 @@
 Fock Variance Ladder — regenerate every figure of the revised package.
 Reads ../results/results.json (written by fvl_verify.py) and recomputes Wigner grids
 and convergence curves deterministically. Output: ../figures/*.png
-M. L. McKnight, ML Innovations Research Lab (ML Innovations LLC), Pheba, MS
+M. L. McKnight, ML Innovations Research Lab, Pheba, MS
 AI tools assisted with code and drafting; the author reviewed and is responsible for all content.
 """
 import json, os, sys

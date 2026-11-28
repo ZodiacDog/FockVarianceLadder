@@ -11,7 +11,7 @@ authors:
   - family-names: McKnight
     given-names: Michael L.
     affiliation: "ML Innovations Research Lab"
-    email: "ml.innovation.research.lab@gmail.com"
+    email: "ml.innovations.research.lab@gmail.com"
 url: "https://github.com/ZodiacDog/FockVarianceLadder"
 repository-code: "https://github.com/ZodiacDog/FockVarianceLadder"
 keywords:
@@ -32,7 +32,7 @@ preferred-citation:
     - family-names: McKnight
       given-names: Michael L.
       affiliation: "ML Innovations Research Lab"
-      email: "ml.innovation.research.lab@gmail.com"
+      email: "ml.innovations.research.lab@gmail.com"
   title: "The Fock Variance Ladder: Unit Variance Steps of the Quantum Harmonic Oscillator and the ML Identity Family — a pedagogical note"
   year: 2026
   notes: "Unrefereed preprint, version 2.0. ML Innovations Research Lab, Pheba, MS."

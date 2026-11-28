@@ -1,7 +1,7 @@
 # Fock Variance Ladder — code (v2.0)
 
-Author: M. L. McKnight, ML Innovations Research Lab (ML Innovations LLC), Pheba, MS.
-Contact: ml.innovation.research.lab@gmail.com
+Author: M. L. McKnight, ML Innovations Research Lab, Pheba, MS.
+Contact: ml.innovations.research.lab@gmail.com
 AI tools assisted with code and drafting. The author reviewed all text, code and results and takes full responsibility for the content.
 
 The code in this directory is licensed under the MIT License (`LICENSE` at the repository root). The paper, figures, and other text are licensed separately under CC BY 4.0 (`LICENSE-CC-BY-4.0`).

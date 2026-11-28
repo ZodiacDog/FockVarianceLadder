@@ -1,8 +1,8 @@
 """
 Fock Variance Ladder — numerical engine (revised, v2.0)
 =======================================================
-M. L. McKnight, ML Innovations Research Lab (ML Innovations LLC), Pheba, MS
-ml.innovation.research.lab@gmail.com
+M. L. McKnight, ML Innovations Research Lab, Pheba, MS
+ml.innovations.research.lab@gmail.com
 
 Conventions (used everywhere in the package)
 --------------------------------------------

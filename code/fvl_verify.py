@@ -3,7 +3,7 @@ Fock Variance Ladder — computational verification suite (revised, v2.0)
 Every number quoted in the revised paper, supplement and protocol is written to
 ../results/results.json by this script. Pass/fail is COMPUTED against stated tolerances;
 nothing is hard-coded as "confirmed".
-M. L. McKnight, ML Innovations Research Lab (ML Innovations LLC), Pheba, MS
+M. L. McKnight, ML Innovations Research Lab, Pheba, MS
 AI tools assisted with code and drafting; the author reviewed and is responsible for all content.
 """
 import json, os, sys, time
@@ -16,7 +16,7 @@ from fvl_core import Oscillator, wigner_laguerre, wigner_parity, converged_N
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "results")
 os.makedirs(OUT, exist_ok=True)
 R = {"meta": {"title": "Fock Variance Ladder computational verification v2.0",
-              "author": "M. L. McKnight, ML Innovations Research Lab (ML Innovations LLC)",
+              "author": "M. L. McKnight, ML Innovations Research Lab",
               "run_time_local": time.strftime("%Y-%m-%d %H:%M %Z"),
               "numpy": np.__version__}}
 TOL = {"exact": 1e-12, "converge_rtol": 1e-9, "analytic": 1e-8, "lindblad_vs_analytic": 1e-6}

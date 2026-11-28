@@ -3,8 +3,8 @@
 **Unit Variance Steps of the Quantum Harmonic Oscillator and the ML Identity Family — a pedagogical note**
 
 Michael L. McKnight  
-ML Innovations Research Lab (ML Innovations LLC), Pheba, MS  
-ml.innovation.research.lab@gmail.com
+ML Innovations Research Lab, Pheba, MS  
+ml.innovations.research.lab@gmail.com
 
 **Status:** unrefereed preprint, version 2.0, 23 November 2026. This is a teaching note, not a claim of new physics, and it has not been submitted to or reviewed by a journal. An earlier February 2026 draft was titled “Shadow of the Unknown.” That name, and the phrase “shadow tomography,” already belong to unrelated work (Aaronson 2018; Huang–Kueng–Preskill 2020), so the package was renamed.
 

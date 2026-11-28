@@ -11,9 +11,9 @@ ROOT = os.path.abspath(os.path.join(HERE, ".."))
 R = json.load(open(os.path.join(ROOT, "results", "results.json")))
 FIG = os.path.join(ROOT, "figures")
 AUTHOR = "M. L. McKnight"
-ORG = "ML Innovations Research Lab (ML Innovations LLC)"
+ORG = "ML Innovations Research Lab"
 PLACE = "Pheba, Mississippi"
-EMAIL = "ml.innovation.research.lab@gmail.com"
+EMAIL = "ml.innovations.research.lab@gmail.com"
 AI_ACK = ("AI tools assisted with code and drafting. The author reviewed all text, code and results "
           "and takes full responsibility for the content.")
 
